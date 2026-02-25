@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/temp/
+*.egg-info/
+.ipynb_checkpoints/
+galaxy.pdf

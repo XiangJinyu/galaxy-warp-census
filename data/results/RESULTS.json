@@ -1,0 +1,56 @@
+{
+  "experiment": "Galaxy Warp Census with DESI Legacy Surveys",
+  "config": {
+    "sample_source": "EGIS (Bizyaev+2014) from VizieR",
+    "imaging_source": "DESI Legacy Surveys DR10 (r-band)",
+    "sample_selection": {
+      "axis_ratio_max": 0.25,
+      "min_diameter_arcsec": 60,
+      "min_redshift": 0.002,
+      "max_redshift": 0.15
+    },
+    "warp_detection": {
+      "midplane_method": "gaussian",
+      "model_selection": "BIC with delta_BIC > 10",
+      "p_value_threshold": 0.01,
+      "min_z_range_arcsec": 0.5,
+      "smoothing_kernel_pix": 2
+    },
+    "random_seed": 42
+  },
+  "sample": {
+    "n_input": 5733,
+    "n_after_selection": 742,
+    "n_successfully_processed": 712,
+    "n_measurable": 704,
+    "n_errors": 30
+  },
+  "metrics": {
+    "warp_frequency": 0.0379,
+    "warp_frequency_ci95_lower": 0.0258,
+    "warp_frequency_ci95_upper": 0.0553,
+    "n_warped": 27,
+    "n_s_warp": 24,
+    "n_u_warp": 3,
+    "s_warp_fraction": 0.8889,
+    "amplitude_median_arcsec": 19.9,
+    "amplitude_mean_arcsec": 42.1,
+    "onset_radius_median_frac": 0.4,
+    "bootstrap_frequency_std": 0.007,
+    "correlation_galaxy_size_rho": 0.492,
+    "correlation_galaxy_size_p": 0.0091,
+    "correlation_redshift_rho": -0.308,
+    "correlation_redshift_p": 0.1434,
+    "correlation_axis_ratio_rho": -0.202,
+    "correlation_axis_ratio_p": 0.3121
+  },
+  "validation": {
+    "synthetic_s_warp_strong_detection_rate": 1.0,
+    "synthetic_s_warp_moderate_detection_rate": 0.99,
+    "synthetic_s_warp_weak_detection_rate": 1.0,
+    "synthetic_u_warp_detection_rate": 1.0,
+    "synthetic_no_warp_false_positive_rate": 0.0,
+    "type_classification_accuracy": 1.0
+  },
+  "storage_used_mb": 5.5529890060424805
+}
